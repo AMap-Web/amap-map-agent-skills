@@ -22,6 +22,7 @@ Supports 20+ AI clients: Cursor, Claude Desktop, Copilot, Codex, Windsurf, etc.
 | Skill | Description |
 |-------|-------------|
 | [amap-map-google-maps-migration](./skills/amap-map-google-maps-migration/SKILL.md) | Migrate from Google Maps to AMap — free public API keys included. 从 Google Maps 零成本迁移到高德地图 |
+| [amap-web-service-quickstart](./skills/amap-web-service-quickstart/SKILL.md) | Build spatial-intelligence agents on AMap Web Service API — all 7 core v3 endpoints with verified samples. 用高德 Web 服务 API 构建空间智能 Agent，七大核心端点全覆盖，附真实验证样例 |
 
 *More skills coming soon. 更多 Skill 陆续上线中。*
 
